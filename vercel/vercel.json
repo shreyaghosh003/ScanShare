@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://scanshare-production.up.railway.app/:path*",
+      "permanent": false
+    }
+  ]
+}
