@@ -1,0 +1,8 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+Caddyfile
+
+data-browser-test/
+.env
